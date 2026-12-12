@@ -4,14 +4,14 @@
   "eras": [
     {
       "name": "founders-era",
-      "count": 135,
+      "count": 136,
       "from": "2026-07-05",
       "to": "2026-12-12",
       "sessions": [
         2,
         114
       ],
-      "size": 791004231
+      "size": 796851828
     },
     {
       "name": "Test Era",
